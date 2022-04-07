@@ -1,1 +1,30 @@
-Welcome to the hello-k-food wiki!
+### Project Proposal
+[서비스 기획서](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D%EC%84%9C%5D-Project-Proposal)  
+<hr/> 
+
+### Scrum logs 
+- [[22 02 08] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-02-08%5D-scrum-log)
+- [[22 02 09] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-02-09%5D-scrum-log)
+- [[22 02 10] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-02-10%5D-scrum-log)
+- [[22 02 11] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-02-11%5D-scrum-log)
+- [[22 02 12] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-02-12%5D-scrum-log)
+- [[22 02 14] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-02-14%5D-scrum-log)
+- [[22 02 15] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-02-15%5D-scrum-log)
+- [[22 02 16] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-02-16%5D-scrum-log)
+- [[22 02 17] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-02-17%5D-scrum-log)
+- [[22 02 18] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-02-18%5D-scrum-log)
+- [[22 02 19] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-02-19%5D-scrum-log)
+- [[22 02 22] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-02-22%5D-scrum-log)
+- [[22 02 23] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-02-23%5D-scrum-log)
+- [[22 02 24] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-02-24%5D-scrum-log)
+- [[22 02 25] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-02-25%5D-scrum-log)
+- [[22 02 26] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-02-26%5D-scrum-log)
+- [[22 03 01] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-03-01%5D-scrum-log)
+- [[22 03 02] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-03-02%5D-scrum-log)
+- [[22 03 03] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-03-03%5D-scrum-log)
+- [[22 03 04] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-03-04%5D-scrum-log)
+- [[22 03 05] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-03-05%5D-scrum-log)
+- [[22 03 08] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-03-08%5D-scrum-log)
+- [[22 03 09] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-03-09%5D-scrum-log)
+- [[22 03 10] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-03-10%5D-scrum-log)
+- [[22 03 11] scrum log](https://kdt-gitlab.elice.io/ai_track/class_03/ai_project/team7/no_chilsu/-/wikis/%5B22-03-11%5D-scrum-log)
